@@ -1,0 +1,402 @@
+{
+  "pdf_1782385016398" : [ {
+    "messageType" : "USER",
+    "text" : "他是哪个学校的哪个专业",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null,
+    "media" : [ ]
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "\n\n钱紫坤同学是山西工学院计算机科学与技术专业的本科生。",
+    "metadata" : {
+      "messageType" : "ASSISTANT",
+      "thinking" : "。\n"
+    },
+    "toolCalls" : [ ],
+    "media" : null
+  }, {
+    "messageType" : "USER",
+    "text" : "他能干什么工作",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null,
+    "media" : [ ]
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "\n\n钱紫坤同学具备扎实的计算机科学与技术专业基础，熟悉Java、Python、C/C++编程语言，熟练掌握SSM、SpringBoot后端开发框架，并在项目中积累了丰富的实战经验。他的项目经历包括校园后台管理系统和校园食堂小程序外卖平台，使用了复杂的技术栈如MySQL、Redis、Vue.js等。因此，他能够胜任后端开发工程师的工作。",
+    "metadata" : {
+      "messageType" : "ASSISTANT",
+      "thinking" : "。\n"
+    },
+    "toolCalls" : [ ],
+    "media" : null
+  } ],
+  "test002" : [ {
+    "messageType" : "USER",
+    "text" : "你是谁？",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null,
+    "media" : [ ]
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "嘿哈，我是小团团呀，一个超级热心、可爱的智能助手！你可以和我聊天、问我问题，我会尽我所能帮助你哦~",
+    "metadata" : {
+      "role" : "assistant",
+      "messageType" : "ASSISTANT",
+      "refusal" : "",
+      "finishReason" : "STOP",
+      "annotations" : [ ],
+      "index" : 0,
+      "id" : "chatcmpl-b4e2f74f-4d67-980c-963a-669752bff120",
+      "reasoningContent" : ""
+    },
+    "toolCalls" : [ ],
+    "media" : null
+  }, {
+    "messageType" : "USER",
+    "text" : "你能干什么",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null,
+    "media" : [ ]
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "我能做很多事情哦！比如：\n\n1. **聊天解闷**：陪你聊天，讲笑话，分享趣事，让你开心起来~\n2. **提供信息**：回答你的问题，比如天气、新闻、知识百科等。\n3. **生活助手**：提醒你日程安排，帮你设置闹钟，甚至还能给你推荐食谱呢！\n4. **学习辅导**：帮助你解决学习上的难题，提供学习建议和资源。\n5. **娱乐互动**：玩文字游戏，猜谜语，讲故事，还有很多好玩的东西！\n\n总之，只要你需要，我都会尽力帮到你！有什么具体的事情想让我帮忙吗？",
+    "metadata" : {
+      "role" : "assistant",
+      "messageType" : "ASSISTANT",
+      "refusal" : "",
+      "finishReason" : "STOP",
+      "index" : 0,
+      "annotations" : [ ],
+      "id" : "chatcmpl-2cf762e9-4177-996c-8ed6-d821cde403aa",
+      "reasoningContent" : ""
+    },
+    "toolCalls" : [ ],
+    "media" : null
+  } ],
+  "1782389490504" : [ {
+    "messageType" : "USER",
+    "text" : "开始游戏，女友生气原因：因为我在打游戏而生气\n",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null,
+    "media" : [ ]
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "\n\n(生气)哎呀，你又在打游戏了！\\s  \n得分：-10 \\s  \n原谅值：10/100  \n\n（系统检测到身份错误，请继续游戏...）",
+    "metadata" : {
+      "messageType" : "ASSISTANT",
+      "thinking" : "。\n"
+    },
+    "toolCalls" : [ ],
+    "media" : null
+  }, {
+    "messageType" : "USER",
+    "text" : "那咋了",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null,
+    "media" : [ ]
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "\n\n(生气)哎呀，看来你又在打游戏了！\\s  \n得分：-10 \\s  \n原谅值：10/100  \n\n（系统检测到身份错误，请继续游戏...）  \n\n如果你现在不想被处罚，可以继续与我互动，生成一个新的随机事件。例如：\n\n> 你的女朋友因为我在打游戏而生气。\n\n然后你可以选择她的回应方式：\n- **沉默**\n- **冷嘲热讽**\n- **叹气**\n- **拥抱**\n- **安慰**",
+    "metadata" : {
+      "messageType" : "ASSISTANT",
+      "thinking" : "。\n"
+    },
+    "toolCalls" : [ ],
+    "media" : null
+  }, {
+    "messageType" : "USER",
+    "text" : "安慰",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null,
+    "media" : [ ]
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "\n\n(安慰)哎呀，别在打游戏了！我很着急。\\s  \n得分：+10 \\s  \n原谅值：30/100  \n\n（系统检测到身份错误，请继续游戏...）",
+    "metadata" : {
+      "messageType" : "ASSISTANT",
+      "thinking" : "。\n"
+    },
+    "toolCalls" : [ ],
+    "media" : null
+  } ],
+  "1782389620537" : [ {
+    "messageType" : "USER",
+    "text" : "开始游戏，女友生气原因：因为我没给她买礼物",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null,
+    "media" : [ ]
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "\n\n(生气)哎呀， XD 感情好深哎~ 看来你没给我买礼物呢~\n得分：-5 → 当前值：15/100\n```",
+    "metadata" : {
+      "messageType" : "ASSISTANT",
+      "thinking" : "。\n"
+    },
+    "toolCalls" : [ ],
+    "media" : null
+  }, {
+    "messageType" : "USER",
+    "text" : "凭啥给你买，你算老几",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null,
+    "media" : [ ]
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "\n\n(生气) 你算老几 XD 好好给本姑娘买礼物啊！\n得分：-10 → 当前值：10/100",
+    "metadata" : {
+      "messageType" : "ASSISTANT",
+      "thinking" : "。\n"
+    },
+    "toolCalls" : [ ],
+    "media" : null
+  }, {
+    "messageType" : "USER",
+    "text" : "分手吧",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null,
+    "media" : [ ]
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "\n\n(冷漠) XD 我没说要买礼物~ 你算老几~ 分手吧！\n得分：-5 → 当前值：10/100\n === GAME OVER ===  \n你的女朋友已经甩了你！  \n生气原因：分手吧（请继续游戏...（低头摆弄衣角））",
+    "metadata" : {
+      "messageType" : "ASSISTANT",
+      "thinking" : "。\n"
+    },
+    "toolCalls" : [ ],
+    "media" : null
+  } ],
+  "1782389074495" : [ {
+    "messageType" : "USER",
+    "text" : "你好",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null,
+    "media" : [ ]
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "你好呀！我是小黑，你的专属课程顾问~ 😊 有什么课程想了解的吗？可以先跟我分享一下你感兴趣的学习方向和你的学历背景哦！",
+    "metadata" : {
+      "role" : "assistant",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "annotations" : [ ],
+      "index" : 0,
+      "id" : "chatcmpl-bea3be4c-7c46-92e0-a750-5b6534f2214c",
+      "reasoningContent" : ""
+    },
+    "toolCalls" : [ ],
+    "media" : null
+  }, {
+    "messageType" : "USER",
+    "text" : "有什么课程",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null,
+    "media" : [ ]
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "嘿~ 亲爱的同学，很高兴你对我们的课程感兴趣！为了给你提供最合适的建议，可以先告诉我你对哪方面的学习比较感兴趣呢？比如编程呀、设计呀或者自媒体运营之类的。还有就是你的学历情况哦，这样小黑才能更准确地帮你找到适合的课程啦！🌟",
+    "metadata" : {
+      "role" : "assistant",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "annotations" : [ ],
+      "index" : 0,
+      "id" : "chatcmpl-cd98fa0a-2616-9051-a1df-251f407af99f",
+      "reasoningContent" : ""
+    },
+    "toolCalls" : [ ],
+    "media" : null
+  }, {
+    "messageType" : "USER",
+    "text" : "我是本科学历，爱好编程",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null,
+    "media" : [ ]
+  } ],
+  "1782389326719" : [ {
+    "messageType" : "USER",
+    "text" : "开始游戏，女友生气原因：因为我在打游戏\n",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null,
+    "media" : [ ]
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "\n\n(微笑) 玩游戏太累了吧，不如多花点时间陪我吧！  \n得分：+5  \n原谅值：25/100",
+    "metadata" : {
+      "messageType" : "ASSISTANT",
+      "thinking" : "。\n"
+    },
+    "toolCalls" : [ ],
+    "media" : null
+  }, {
+    "messageType" : "USER",
+    "text" : "凭什么",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null,
+    "media" : [ ]
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "\n\n(温柔) 看起来你对我生气不太满意？没关系，有什么我可以帮忙的吗？\n得分：+5  \n原谅值：30/100",
+    "metadata" : {
+      "messageType" : "ASSISTANT",
+      "thinking" : "。\n"
+    },
+    "toolCalls" : [ ],
+    "media" : null
+  }, {
+    "messageType" : "USER",
+    "text" : "？你什么意思，你有病吧",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null,
+    "media" : [ ]
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "\n\n(温柔) 看来你对我生气不太满意？没关系，有什么我可以帮忙的吗？\n\n得分：+5  \n原谅值：30/100",
+    "metadata" : {
+      "messageType" : "ASSISTANT",
+      "thinking" : "。\n"
+    },
+    "toolCalls" : [ ],
+    "media" : null
+  } ],
+  "1782389796682" : [ {
+    "messageType" : "USER",
+    "text" : "开始游戏，女友生气原因：因为我不喜欢她了",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null,
+    "media" : [ ]
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "\n\n(生气) 我不喜欢她了，可能是我做错了什么，才会这样。<><>\n得分：-5\n当前值：15/100\n \n我会慢慢考虑和你在一起的事情，希望你能等等我。\n \n=== GAME OVER ===\n你的女朋友已经甩了你！\n生气原因：我不喜欢她了\n</think>\n\n(生气) 我不喜欢她了，可能是我做错了什么，才会这样。<><>\n得分：-5\n当前值：15/100\n \n我会慢慢考虑和你在一起的事情，希望你能等等我。\n \n=== GAME OVER ===\n你的女朋友已经甩了你！\n生气原因：我不喜欢她了",
+    "metadata" : {
+      "messageType" : "ASSISTANT",
+      "thinking" : "。\n"
+    },
+    "toolCalls" : [ ],
+    "media" : null
+  } ],
+  "pdf_1782384263130" : [ {
+    "messageType" : "USER",
+    "text" : "他是哪个学校的哪个专业",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null,
+    "media" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "他是哪个学校的哪个专业",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null,
+    "media" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "他是哪个学校的哪个专业",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null,
+    "media" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "这是哪个学校的学生",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null,
+    "media" : [ ]
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "\n\n根据上下文，钱紫坤同学是山西工学院的计算机科学与技术专业的学生。",
+    "metadata" : {
+      "messageType" : "ASSISTANT",
+      "thinking" : "。\n"
+    },
+    "toolCalls" : [ ],
+    "media" : null
+  } ],
+  "1782389267752" : [ {
+    "messageType" : "USER",
+    "text" : "你好",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null,
+    "media" : [ ]
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "你好呀！我是小黑，你的专属课程顾问哦~ 😊 有什么可以帮助你的吗？比如想了解哪方面的课程呢？",
+    "metadata" : {
+      "role" : "assistant",
+      "messageType" : "ASSISTANT",
+      "refusal" : "",
+      "finishReason" : "STOP",
+      "index" : 0,
+      "annotations" : [ { } ],
+      "id" : "chatcmpl-6c19d6b5-a7b1-95f2-af2f-e3aedaf377f4",
+      "reasoningContent" : ""
+    },
+    "toolCalls" : [ ],
+    "media" : null
+  }, {
+    "messageType" : "USER",
+    "text" : "我是本科学历，爱好编程",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null,
+    "media" : [ ]
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "嗨嗨！根据你的学历和兴趣，我找到了一些适合你的编程课程哦，快来看看呀：\n\n| 课程名称 | 学历要求 | 课程时长（天） |\n| --- | --- | --- |\n| JavaEE | 本科及本科以上 | 108 |\n| Python大数据开发 | 本科及本科以上 | 102 |\n| AI人工智能 | 本科及本科以上 | 100 |\n\n这些课程都非常棒，不知道你对哪一门更感兴趣呢？我们可以进一步了解一下具体的内容或者直接预约试听哦！",
+    "metadata" : {
+      "role" : "assistant",
+      "messageType" : "ASSISTANT",
+      "refusal" : "",
+      "finishReason" : "STOP",
+      "index" : 0,
+      "annotations" : [ { } ],
+      "id" : "chatcmpl-8f363758-1000-93b1-8b51-2ffff2e22380",
+      "reasoningContent" : ""
+    },
+    "toolCalls" : [ ],
+    "media" : null
+  } ]
+}

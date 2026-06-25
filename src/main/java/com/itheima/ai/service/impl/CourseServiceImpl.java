@@ -1,0 +1,11 @@
+package com.itheima.ai.service.impl;
+
+import com.itheima.ai.entity.po.Course;
+import com.itheima.ai.mapper.CourseMapper;
+import com.itheima.ai.service.ICourseService;
+import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
+import org.springframework.stereotype.Service;
+
+@Service
+public class CourseServiceImpl extends ServiceImpl<CourseMapper, Course> implements ICourseService {
+}
